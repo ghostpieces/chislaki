@@ -1,0 +1,7 @@
+﻿a,b,c,count_sp_naive,count_sp_fastpow,count_sp_iter,passed
+2,7,4,2,2,2,True
+3,11,1,3,3,3,True
+5,101,7,0,0,0,True
+17,1000,3,0,0,0,True
+123,10000,456,0,0,0,True
+321,100000,789,0,0,0,True

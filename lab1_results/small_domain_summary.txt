@@ -1,0 +1,5 @@
+zero_points: 30629
+two_or_more_points: 7344
+max_kappa: 2352.0
+max_kappa_point: (10, 49, 0, 0)
+stable_point: (1, 4, 3, 0)

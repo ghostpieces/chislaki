@@ -1,0 +1,6 @@
+Наклоны логарифмических аппроксимаций и экстраполяция на b=100000
+count_naive: slope=1.9892; estimated_seconds_b_1e5=155.733
+count_fastpow: slope=1.0997; estimated_seconds_b_1e5=0.0491748
+count_iter: slope=0.9453; estimated_seconds_b_1e5=0.00318268
+count_naive/count_iter при b=10000: 4510.07 раз
+Замер count_naive при b=100000 не проводится: ожидаемое время значительно больше, чем при b=10000, из-за квадратичной сложности.

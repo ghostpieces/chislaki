@@ -1,0 +1,4 @@
+﻿algorithm,full_range,sparse_range,explanation
+count_naive,O(b^2),O(k*b),Для каждого выбранного y выполняется y умножений
+count_fastpow,O(b log b),O(k log b),Быстрое модульное возведение в степень для каждого y
+count_iter,O(b),O(b),Один проход по всему диапазону y
